@@ -1,0 +1,27 @@
+{
+  "title": "Why Brain Freeze Actually Hurts",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "tension",
+  "sources": [
+    "Serrador et al., Experimental Biology 2012 / FASEB J (sipping ice water against the palate: anterior cerebral artery dilates, blood flow rises, pain eases as it constricts)",
+    "Wake Forest Baptist Medical Center (2013), 'It's brain freeze season' (cold at the back of the throat where the internal carotid and anterior cerebral arteries meet; press the tongue to the roof of the mouth or drink something tepid)",
+    "Cold-stimulus headache (sphenopalatine ganglioneuralgia): constriction then rebound dilation, pain referred via the trigeminal nerve"
+  ],
+  "lines": [
+    { "text": "You eat ice cream too fast and your head hurts,", "caps": "You eat *ice cream | too *fast, | your head *hurts," },
+    { "text": "but your brain isn't actually freezing.", "caps": "but your *brain | isn't actually *freezing." },
+    { "text": "The cold hits the roof of your mouth,", "caps": "The *cold hits | the roof of your *mouth," },
+    { "text": "right where big arteries carry blood up to your brain.", "caps": "right where big *arteries | carry *blood | up to your *brain." },
+    { "text": "Those vessels clamp down from the cold,", "caps": "Those *vessels | clamp *down" },
+    { "text": "then suddenly swell wide open to warm everything back up.", "caps": "then suddenly *swell | wide *open | to *warm | everything back *up." },
+    { "text": "That rush of blood stretches the artery,", "caps": "That *rush of blood | *stretches the artery," },
+    { "text": "and the nerves in your face fire off pain, which your brain reads as a headache.", "caps": "and the *nerves | in your *face | fire off *pain, | which your *brain | reads as a *headache." },
+    { "text": "The fix? Press your tongue to the roof of your mouth.", "caps": "The *fix? | Press your *tongue | to the *roof" },
+    { "text": "It warms things up, and the pain fades in seconds.", "caps": "It *warms things up, | the pain *fades | in *seconds." },
+    { "text": "What gives you the worst brain freeze? Tell me in the comments.", "caps": "What *gives you | the worst *brain freeze? | Tell me *below." }
+  ]
+}

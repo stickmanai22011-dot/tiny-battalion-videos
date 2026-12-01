@@ -1,0 +1,85 @@
+{
+ "duration": 41.753,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Stop worrying about cracking your knuckles",
+   "start": 0.4,
+   "end": 2.59
+  },
+  {
+   "i": 1,
+   "text": "until you see what an MRI scan caught inside one.",
+   "start": 3.01,
+   "end": 6.499
+  },
+  {
+   "i": 2,
+   "text": "Every knuckle is a little capsule of fluid,",
+   "start": 6.779,
+   "end": 9.149
+  },
+  {
+   "i": 3,
+   "text": "and when you pull the bones apart,",
+   "start": 9.739,
+   "end": 11.359
+  },
+  {
+   "i": 4,
+   "text": "the pressure inside drops so fast",
+   "start": 11.669,
+   "end": 13.89
+  },
+  {
+   "i": 5,
+   "text": "that a gas bubble suddenly forms, and that's the pop.",
+   "start": 13.89,
+   "end": 17.361
+  },
+  {
+   "i": 6,
+   "text": "It's not your bones grinding or snapping.",
+   "start": 17.641,
+   "end": 19.933
+  },
+  {
+   "i": 7,
+   "text": "And that bubble stays for about twenty minutes,",
+   "start": 20.213,
+   "end": 22.623
+  },
+  {
+   "i": 8,
+   "text": "which is why you can't crack the same knuckle twice in a row.",
+   "start": 23.053,
+   "end": 26.459
+  },
+  {
+   "i": 9,
+   "text": "But what about arthritis?",
+   "start": 26.739,
+   "end": 28.288
+  },
+  {
+   "i": 10,
+   "text": "Well, one doctor cracked only his left hand for sixty years,",
+   "start": 28.568,
+   "end": 32.238
+  },
+  {
+   "i": 11,
+   "text": "then compared both hands, and neither one had arthritis.",
+   "start": 32.708,
+   "end": 36.393
+  },
+  {
+   "i": 12,
+   "text": "So who's the loudest knuckle cracker you know? Tell me in the comments.",
+   "start": 36.673,
+   "end": 40.573
+  }
+ ]
+}

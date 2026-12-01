@@ -1,0 +1,64 @@
+{
+  "title": "The Steam Engine Built 2,000 Years Too Early",
+  "voice": "bm_george",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 1.0,
+  "gap": 0.3,
+  "music": "bed",
+  "sources": [
+    "MacTutor (St Andrews), 'Hero of Alexandria' (1st century CE; aeolipile, the first known device turning steam into rotary motion)",
+    "Hero, Pneumatica (coin-operated holy-water dispenser; aeolipile)",
+    "Encyclopaedia Britannica, 'Thomas Newcomen' (first practical steam engine, 1712)"
+  ],
+  "lines": [
+    {
+      "text": "You think the steam engine was invented in the seventeen hundreds,",
+      "caps": "You *think | the *steam engine | was *invented | in the *1700s,"
+    },
+    {
+      "text": "but someone built one in Roman Egypt, two thousand years earlier.",
+      "caps": "but *someone | built *one | in Roman *Egypt, | *2,000 years earlier."
+    },
+    {
+      "text": "His name was Hero, and he lived in Alexandria.",
+      "caps": "His name was *Hero, | in *Alexandria."
+    },
+    {
+      "text": "He put water in a bronze ball and lit a fire underneath it.",
+      "caps": "He put *water | in a *bronze ball, | lit a *fire"
+    },
+    {
+      "text": "Steam shot out of two bent pipes, and the ball spun around.",
+      "caps": "Steam shot *out | of two *bent pipes, | the ball *spun."
+    },
+    {
+      "text": "That's the same push that moves a rocket today.",
+      "caps": "The same *push | that moves a *rocket."
+    },
+    {
+      "text": "He even built the first vending machine, selling holy water for a coin.",
+      "caps": "He even *built | the first *vending | *machine, | selling holy *water | for a *coin."
+    },
+    {
+      "text": "But many historians think cheap labor meant nobody saw the point.",
+      "caps": "But many *historians | cheap *labor | nobody saw the *point."
+    },
+    {
+      "text": "So his engine stayed a toy,",
+      "caps": "So his *engine | stayed a *toy,"
+    },
+    {
+      "text": "and the world waited more than sixteen hundred years",
+      "caps": "and the *world | *waited | more than *1,600 | *years"
+    },
+    {
+      "text": "for steam to finally power the Industrial Revolution.",
+      "caps": "for steam to *finally | power the *Industrial | *Revolution."
+    },
+    {
+      "text": "Which other invention came too early? Tell me in the comments.",
+      "caps": "Which other *invention | came too *early? | Tell me *below."
+    }
+  ]
+}

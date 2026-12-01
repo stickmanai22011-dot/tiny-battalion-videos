@@ -1,0 +1,29 @@
+{
+  "title": "What Really Happens When You Crack Your Knuckles",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.28,
+  "music": "bed",
+  "sources": [
+    "Kawchuk et al., PLOS ONE 2015, 'Real-Time Visualization of Joint Cavitation' (MRI shows the crack is a cavity forming as the joint separates; refractory period about 20 minutes)",
+    "Unger D., Arthritis & Rheumatism 1998, 'Does knuckle cracking lead to arthritis of the fingers?' (cracked only his left hand for about 60 years; no arthritis in either hand)",
+    "Boutin et al., UC Davis 2015 RSNA study (habitual crackers showed no more joint damage)"
+  ],
+  "lines": [
+    { "text": "Stop worrying about cracking your knuckles", "caps": "STOP *WORRYING | ABOUT YOUR *KNUCKLES" },
+    { "text": "until you see what an MRI scan caught inside one.", "caps": "UNTIL YOU *SEE | WHAT AN *MRI | CAUGHT *INSIDE" },
+    { "text": "Every knuckle is a little capsule of fluid,", "caps": "EVERY *KNUCKLE | A LITTLE *CAPSULE | OF *FLUID" },
+    { "text": "and when you pull the bones apart,", "caps": "WHEN YOU *PULL | THE BONES *APART" },
+    { "text": "the pressure inside drops so fast", "caps": "THE *PRESSURE | DROPS SO *FAST" },
+    { "text": "that a gas bubble suddenly forms, and that's the pop.", "caps": "A GAS *BUBBLE | SUDDENLY *FORMS | THAT'S THE *POP" },
+    { "text": "It's not your bones grinding or snapping.", "caps": "NOT YOUR *BONES | *GRINDING | OR *SNAPPING" },
+    { "text": "And that bubble stays for about twenty minutes,", "caps": "AND THAT *BUBBLE | STAYS *20 MINUTES" },
+    { "text": "which is why you can't crack the same knuckle twice in a row.", "caps": "WHICH IS *WHY | YOU *CAN'T | CRACK IT *TWICE" },
+    { "text": "But what about arthritis?", "caps": "BUT WHAT *ABOUT | *ARTHRITIS?" },
+    { "text": "Well, one doctor cracked only his left hand for sixty years,", "caps": "ONE *DOCTOR | CRACKED HIS *LEFT | FOR *60 YEARS" },
+    { "text": "then compared both hands, and neither one had arthritis.", "caps": "THEN *COMPARED | NEITHER *ONE | HAD *ARTHRITIS" },
+    { "text": "So who's the loudest knuckle cracker you know? Tell me in the comments.", "caps": "WHO'S THE *LOUDEST | KNUCKLE *CRACKER? | TELL ME *BELOW" }
+  ]
+}

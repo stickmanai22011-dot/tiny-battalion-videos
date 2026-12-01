@@ -1,0 +1,73 @@
+{
+ "duration": 36.599,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You eat ice cream too fast and your head hurts,",
+   "start": 0.35,
+   "end": 3.09
+  },
+  {
+   "i": 1,
+   "text": "but your brain isn't actually freezing.",
+   "start": 3.53,
+   "end": 5.597
+  },
+  {
+   "i": 2,
+   "text": "The cold hits the roof of your mouth,",
+   "start": 5.857,
+   "end": 7.827
+  },
+  {
+   "i": 3,
+   "text": "right where big arteries carry blood up to your brain.",
+   "start": 8.297,
+   "end": 11.193
+  },
+  {
+   "i": 4,
+   "text": "Those vessels clamp down from the cold,",
+   "start": 11.453,
+   "end": 13.503
+  },
+  {
+   "i": 5,
+   "text": "then suddenly swell wide open to warm everything back up.",
+   "start": 13.983,
+   "end": 17.739
+  },
+  {
+   "i": 6,
+   "text": "That rush of blood stretches the artery,",
+   "start": 17.999,
+   "end": 20.109
+  },
+  {
+   "i": 7,
+   "text": "and the nerves in your face fire off pain, which your brain reads as a headache.",
+   "start": 20.649,
+   "end": 25.505
+  },
+  {
+   "i": 8,
+   "text": "The fix? Press your tongue to the roof of your mouth.",
+   "start": 25.765,
+   "end": 28.389
+  },
+  {
+   "i": 9,
+   "text": "It warms things up, and the pain fades in seconds.",
+   "start": 28.649,
+   "end": 31.746
+  },
+  {
+   "i": 10,
+   "text": "What gives you the worst brain freeze? Tell me in the comments.",
+   "start": 32.006,
+   "end": 35.339
+  }
+ ]
+}
