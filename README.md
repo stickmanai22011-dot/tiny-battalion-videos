@@ -10,4 +10,4 @@ The 6:30 PM posting task uploads every folder that has no `posted.json` yet to t
 then writes `posted.json` (`{"video_id", "url", "posted_at"}`) so nothing is posted twice.
 
 Channels: `survive-in-3-steps` (Survive3Steps), `born-too-early` (Born Too Early), `seethru` (SeeThru), `body-glitch` (Body Glitch).
-`2026-12-01-part1-india/` is Tiny Battalion, which the owner posts by hand: the posting task never touches it.
+`tiny-battalion/` is Tiny Battalion (YouTube channel BraveStoriez): posted by the 6:30 PM task like the others. Its video.mp4 is the YouTube version with the song mixed in (`tiny-battalion/song.mp3`, never a folder of its own). `2026-12-01-part1-india/` is the old original render, kept for reference: never post it.
