@@ -1,0 +1,105 @@
+{
+ "title": "The Tank Hunter of Asal Uttar",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lead": 0.4,
+ "outro": 1.4,
+ "gap": 0.2,
+ "music": "none",
+ "sources": [
+  "Wikipedia, 'Abdul Hamid (soldier)': Company Quartermaster Havildar, 4 Grenadiers, born 1 July 1933, killed 10 September 1965 at Asal Uttar, posthumous Param Vir Chakra",
+  "ThePrint, 'India remembers 1965 PVC winner Abdul Hamid, and here's how many Pattons he really smashed' (jeep-mounted recoilless gun; tank counts differ between accounts)",
+  "The Better India, 'Havildar Abdul Hamid' (citation sent 9 Sept credited four tanks; other accounts say eight)",
+  "Wikipedia, 'Battle of Asal Uttar' (8-10 Sept 1965; horseshoe defence; sugarcane fields flooded overnight; M47/M48 Pattons; 97 tanks lost; Patton Nagar)",
+  "Outlook India, 'Patton Wreckers' Day' (Pakistan lost 97 tanks including 72 Pattons)"
+ ],
+ "lines": [
+  {
+   "text": "This Indian soldier hunted tanks from an open jeep.",
+   "caps": "HUNTED *TANKS | FROM A *JEEP"
+  },
+  {
+   "text": "Meet Abdul Hamid,",
+   "caps": "ABDUL *HAMID"
+  },
+  {
+   "text": "of the Fourth Grenadiers.",
+   "caps": "4TH *GRENADIERS"
+  },
+  {
+   "text": "Nineteen sixty-five. Pakistan's tanks push into Punjab,",
+   "caps": "*1965 | TANKS INTO *PUNJAB"
+  },
+  {
+   "text": "new American Pattons, called almost unbeatable.",
+   "caps": "AMERICAN *PATTONS | ALMOST *UNBEATABLE"
+  },
+  {
+   "text": "So India sets a trap.",
+   "caps": "SO... | A *TRAP"
+  },
+  {
+   "text": "They flood the fields near Asal Uttar,",
+   "caps": "THEY *FLOOD | NEAR *ASAL UTTAR"
+  },
+  {
+   "text": "and wait in a horseshoe.",
+   "caps": "AND *WAIT | IN A *HORSESHOE"
+  },
+  {
+   "text": "The Pattons roll in, and get stuck in the mud.",
+   "caps": "*STUCK | IN THE *MUD"
+  },
+  {
+   "text": "Hamid drives out with a recoilless gun on his jeep.",
+   "caps": "A *RECOILLESS GUN | ON HIS *JEEP"
+  },
+  {
+   "text": "He hides in the cane till a tank gets close,",
+   "caps": "HE *HIDES | *CLOSE"
+  },
+  {
+   "text": "fires, and drives off.",
+   "caps": "*FIRES! | DRIVES *OFF"
+  },
+  {
+   "text": "Again, and again.",
+   "caps": "*AGAIN | AND *AGAIN"
+  },
+  {
+   "text": "Accounts differ, between three and eight tanks.",
+   "caps": "ACCOUNTS *DIFFER | BETWEEN *3 | AND *8 TANKS"
+  },
+  {
+   "text": "On the tenth of September, he aims at one more,",
+   "caps": "10 *SEPTEMBER | ONE *MORE"
+  },
+  {
+   "text": "but a shell hits his jeep.",
+   "caps": "BUT A *SHELL | HITS HIS *JEEP"
+  },
+  {
+   "text": "He was thirty-two.",
+   "caps": "HE WAS *32",
+   "gap": 0.5
+  },
+  {
+   "text": "Pakistan lost nearly a hundred tanks there,",
+   "caps": "NEARLY *100 TANKS"
+  },
+  {
+   "text": "and the field became Patton Nagar.",
+   "caps": "PATTON *NAGAR"
+  },
+  {
+   "text": "Hamid got India's highest award for bravery, the Param Vir Chakra.",
+   "caps": "INDIA'S *HIGHEST | PARAM VIR *CHAKRA"
+  },
+  {
+   "text": "Which country should I cover next? Comment below.",
+   "caps": "WHICH *COUNTRY | *NEXT? | COMMENT *BELOW"
+  }
+ ],
+ "cta": "SUBSCRIBE FOR MORE",
+ "cta_word": "below"
+}
