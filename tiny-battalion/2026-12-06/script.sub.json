@@ -1,0 +1,102 @@
+{
+ "title": "The Ghost Army",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lead": 0.4,
+ "outro": 1.4,
+ "gap": 0.2,
+ "music": "none",
+ "sources": [
+  "Smithsonian Magazine, 'When an Army of Artists Fooled Hitler': about 1,100 soldiers; Arthur Shilstone and two Frenchmen who saw four GIs lift a 40-ton Sherman, 'The Americans are very strong'; 500-lb speakers with a 15-mile range; posed as the 30th and 79th divisions for the Ninth Army's Rhine crossing; est. 15,000-30,000 US lives saved",
+  "Ghost Army Legacy Project roster, 'Arthur Rudolf Shilstone': T/5, 603rd Engineer Camouflage Battalion; painting of two Frenchmen on bicycles watching four GIs lift the tank",
+  "The Week, 'How a Ghost Army of American artists helped defeat Hitler': the 90-pound inflatable tank",
+  "History.com, 'The Ghost Army of World War II': sound heard about 15 miles away; about 600 dummies 10 miles south of the intended Rhine crossing (Operation Viersen); 15,000-30,000 lives; Congressional Gold Medal 2022",
+  "Ghost Army Legacy Project, '23rd Headquarters Special Troops' and 'Operation Viersen' archive: visual, radio and sonic deception units; March 1945 Rhine deception for the 9th Army",
+  "NPR, 2024-03-21, 'After decades of secrecy, the Ghost Army is honored': Gold Medal act signed in 2022, presented at the Capitol in March 2024",
+  "Ghost Army Legacy Project, 'Operation Viersen': bulldozer/track work; enemy expected a crossing in the Uerdingen area"
+ ],
+ "lines": [
+  {
+   "text": "Why were four American soldiers lifting a forty-ton tank in nineteen forty-four?",
+   "caps": "FOUR *SOLDIERS | A 40-TON *TANK"
+  },
+  {
+   "text": "Two Frenchmen on bikes saw it happen.",
+   "caps": "TWO *FRENCHMEN | SAW IT *HAPPEN"
+  },
+  {
+   "text": "A GI, Arthur Shilstone, told them,",
+   "caps": "ARTHUR *SHILSTONE"
+  },
+  {
+   "text": "The Americans are very strong.",
+   "caps": "THE AMERICANS | VERY *STRONG"
+  },
+  {
+   "text": "But that tank was made of rubber.",
+   "caps": "MADE OF *RUBBER"
+  },
+  {
+   "text": "It weighed about ninety pounds.",
+   "caps": "ABOUT *90 POUNDS"
+  },
+  {
+   "text": "Meet the Ghost Army.",
+   "caps": "THE GHOST *ARMY"
+  },
+  {
+   "text": "About eleven hundred men, many of them artists,",
+   "caps": "*1,100 MEN | MANY *ARTISTS"
+  },
+  {
+   "text": "faking a whole army.",
+   "caps": "FAKING A WHOLE *ARMY"
+  },
+  {
+   "text": "They pumped up rubber tanks and faked the tracks.",
+   "caps": "RUBBER *TANKS | FAKE *TRACKS"
+  },
+  {
+   "text": "Speakers blasted tank noise, heard up to fifteen miles away.",
+   "caps": "TANK *NOISE | *15 MILES AWAY"
+  },
+  {
+   "text": "Plus fake radio chatter.",
+   "caps": "FAKE *RADIO"
+  },
+  {
+   "text": "March, nineteen forty-five. The army has to cross the Rhine.",
+   "caps": "MARCH *1945 | CROSS THE *RHINE"
+  },
+  {
+   "text": "So they set up about six hundred dummies,",
+   "caps": "*600 DUMMIES"
+  },
+  {
+   "text": "ten miles south of the real crossing.",
+   "caps": "10 MILES *SOUTH"
+  },
+  {
+   "text": "The Germans watch the wrong spot.",
+   "caps": "THE *WRONG SPOT"
+  },
+  {
+   "text": "They're credited with saving fifteen to thirty thousand lives.",
+   "caps": "SAVING *15,000 | TO *30,000 LIVES"
+  },
+  {
+   "text": "In twenty twenty-two, Congress voted them its Gold Medal.",
+   "caps": "IN *2022 | *CONGRESS | GOLD *MEDAL"
+  },
+  {
+   "text": "Subscribe for a new true war story every day.",
+   "caps": "*SUBSCRIBE | TRUE WAR *STORY | EVERY *DAY"
+  },
+  {
+   "text": "Which wartime trick should I cover next? Comment below.",
+   "caps": "WHICH *TRICK | *NEXT? | COMMENT *BELOW"
+  }
+ ],
+ "cta": "SUBSCRIBE FOR MORE",
+ "cta_word": "below"
+}
