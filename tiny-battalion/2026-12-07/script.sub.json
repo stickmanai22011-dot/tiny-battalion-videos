@@ -1,0 +1,40 @@
+{
+ "title": "The Dane Who Won Britain's Highest Medal",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lead": 0.4,
+ "outro": 1.4,
+ "gap": 0.2,
+ "music": "none",
+ "sources": [
+  "Wikipedia, 'Anders Lassen': born 22 Sept 1920, Denmark; Danish merchant navy, came to Britain 1940; Operation Postmaster, capture of Italian and German ships from neutral Spanish Fernando Po (Gulf of Guinea), immediate Military Cross; two bars to the MC (27 Sept 1943, 15 Feb 1944); Lake Comacchio, night of 8/9 April 1945, patrol of one officer and 17 other ranks along a narrow road flanked by water; three positions wiped out, six machine guns silenced; hit while calling on the enemy to come out, threw a last grenade; refused evacuation; died aged 24; posthumous VC, London Gazette 4 Sept 1945; only non-Commonwealth VC recipient of WWII; buried Argenta Gap War Cemetery; VC at the Museum of Danish Resistance, Copenhagen",
+  "CWGC casualty record, Major Anders Frederick Emil V. Schau Lassen, VC, MC and two bars, died 9 April 1945",
+  "Lord Ashcroft, 'Bravest (and only) SAS man to receive Victoria Cross' (2025): led 18 men in a diversionary raid at Lake Comacchio, Operation Roast; challenged, claim to be fishermen failed; three positions; refused evacuation; aged 24; only non-Commonwealth WWII VC",
+  "Wikipedia, 'Operation Postmaster': January 1942, Small Scale Raiding Force, Fernando Po; Italian liner Duchessa d'Aosta and German tug Likomba towed out at night"
+ ],
+ "lines": [
+  { "text": "You'd think Britain's top bravery medal is only for its own soldiers.", "caps": "BRITAIN'S *TOP MEDAL | ONLY ITS *OWN?" },
+  { "text": "In nineteen forty-five, a Dane won it.", "caps": "IN *1945 | A *DANE WON IT" },
+  { "text": "Meet Anders Lassen,", "caps": "ANDERS *LASSEN" },
+  { "text": "a Danish sailor turned British commando.", "caps": "DANISH *SAILOR | BRITISH *COMMANDO" },
+  { "text": "Nineteen forty-two. A neutral port off Africa", "caps": "*1942 | A NEUTRAL *PORT | OFF *AFRICA" },
+  { "text": "is hiding enemy ships.", "caps": "HIDING *ENEMY SHIPS" },
+  { "text": "His team slips in at night and tows them away.", "caps": "AT *NIGHT | TOWS THEM *AWAY" },
+  { "text": "He'd win the Military Cross three times.", "caps": "MILITARY *CROSS | *THREE TIMES" },
+  { "text": "April nineteen forty-five. Lake Comacchio, Italy.", "caps": "APRIL *1945 | LAKE *COMACCHIO" },
+  { "text": "He leads eighteen men down a road with water on both sides.", "caps": "*18 MEN | WATER ON *BOTH SIDES" },
+  { "text": "A sentry calls out. They say they're fishermen.", "caps": "A *SENTRY | THEY'RE *FISHERMEN" },
+  { "text": "Machine guns open fire.", "caps": "MACHINE *GUNS | *FIRE" },
+  { "text": "Lassen charges with grenades.", "caps": "*GRENADES" },
+  { "text": "One post, two, three.", "caps": "*ONE | *TWO | *THREE" },
+  { "text": "Then he's hit, but throws one last grenade.", "caps": "HE'S *HIT | ONE *LAST GRENADE" },
+  { "text": "He won't be carried out, so his men can escape.", "caps": "WON'T BE *CARRIED | MEN *ESCAPE" },
+  { "text": "He was twenty-four.", "caps": "HE WAS *24", "gap": 0.5 },
+  { "text": "His Victoria Cross was the only one in World War Two", "caps": "VICTORIA *CROSS | THE ONLY *ONE" },
+  { "text": "for a man from outside the Commonwealth.", "caps": "OUTSIDE THE *COMMONWEALTH" },
+  { "text": "Subscribe for a new true war story every day.", "caps": "*SUBSCRIBE | NEW STORY *EVERY DAY" },
+  { "text": "Which country should I cover next? Comment below.", "caps": "WHICH *COUNTRY | *NEXT? | COMMENT *BELOW" }
+ ],
+ "cta": "SUBSCRIBE FOR MORE",
+ "cta_word": "below"
+}
