@@ -1,0 +1,96 @@
+{
+ "title": "The Pole Who Walked Into Auschwitz on Purpose",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lead": 0.4,
+ "outro": 1.4,
+ "gap": 0.2,
+ "music": "none",
+ "sources": [
+  "Smithsonian Magazine, 'The Daring Polish Resistance Fighter Who Volunteered to Be Sent to Auschwitz': arrested in a Warsaw street roundup 19 September 1940, transferred two days later; papers of Tomasz Serafinski; prisoner 4859; recruited fellow prisoners; reports carried out in the memories of released prisoners to Warsaw, then to the Polish government in London (first one by Aleksander Wielopolski, October 1940); historian Jochen Bohler: the Western Allies 'did not react to the reports'; escape 26 April 1943 with Jan Redzej and Edward Ciesielski from a bakery outside the camp, forcing its iron door, to the Vistula and forest; Warsaw Uprising 1944; arrested by the secret police May 1947; executed 25 May 1948 aged 47; exonerated 1990",
+  "Auschwitz-Birkenau State Museum, '67th anniversary of the death of Cavalry Captain Witold Pilecki': second Warsaw transport 22 September 1940; prisoner 4859 under the name Tomasz Serafinski; escaped the night of 26/27 April 1943 with two colleagues when at risk of exposure; report written June 1943; sentenced to death 15 March 1948 for alleged espionage; executed 25 May 1948; posthumously promoted to colonel 2013",
+  "Wikipedia, 'Witold Pilecki': born 13 May 1901; cavalry officer (rotmistrz), Secret Polish Army; about 947 days in the camp; communist authorities, rehabilitated 1990",
+  "NPR, 'Meet The Man Who Sneaked Into Auschwitz' (2010)"
+ ],
+ "lines": [
+  {
+   "text": "You'd never walk into Auschwitz on purpose. This Polish officer did.",
+   "caps": "INTO *AUSCHWITZ | ON *PURPOSE"
+  },
+  {
+   "text": "Meet Witold Pilecki,",
+   "caps": "WITOLD *PILECKI"
+  },
+  {
+   "text": "a captain in Poland's secret underground.",
+   "caps": "A *CAPTAIN | SECRET *UNDERGROUND"
+  },
+  {
+   "text": "Nineteen forty. He steps into a German street roundup in Warsaw,",
+   "caps": "*1940 | A STREET *ROUNDUP | IN *WARSAW"
+  },
+  {
+   "text": "and lets himself get caught.",
+   "caps": "LETS HIMSELF GET *CAUGHT"
+  },
+  {
+   "text": "Days later, he's prisoner four eight five nine.",
+   "caps": "PRISONER *4859"
+  },
+  {
+   "text": "Inside, he builds a secret network.",
+   "caps": "A *SECRET | *NETWORK"
+  },
+  {
+   "text": "Freed prisoners carry his reports out, memorized.",
+   "caps": "HIS *REPORTS | *MEMORIZED"
+  },
+  {
+   "text": "They reach London. The Allies don't act.",
+   "caps": "*LONDON | THE ALLIES DON'T *ACT"
+  },
+  {
+   "text": "In nineteen forty-three, he's about to be exposed.",
+   "caps": "IN *1943 | ABOUT TO BE *EXPOSED"
+  },
+  {
+   "text": "So one night, he and two others break out through a bakery door,",
+   "caps": "ONE *NIGHT | TWO *OTHERS | A BAKERY *DOOR"
+  },
+  {
+   "text": "and run for the river.",
+   "caps": "*RUN | FOR THE *RIVER"
+  },
+  {
+   "text": "Nine hundred forty-seven days inside.",
+   "caps": "*947 DAYS"
+  },
+  {
+   "text": "After the war, Poland's communist rulers arrest him as a spy.",
+   "caps": "AFTER THE *WAR | ARRESTED AS A *SPY"
+  },
+  {
+   "text": "In nineteen forty-eight, they execute him.",
+   "caps": "IN *1948"
+  },
+  {
+   "text": "He was forty-seven.",
+   "caps": "HE WAS *47",
+   "gap": 0.5
+  },
+  {
+   "text": "Poland cleared his name in nineteen ninety.",
+   "caps": "CLEARED HIS *NAME | IN *1990"
+  },
+  {
+   "text": "Subscribe for a new true war story every day.",
+   "caps": "*SUBSCRIBE | NEW STORY *EVERY DAY"
+  },
+  {
+   "text": "Which country should I cover next? Comment below.",
+   "caps": "WHICH *COUNTRY | *NEXT? | COMMENT *BELOW"
+  }
+ ],
+ "cta": "SUBSCRIBE FOR MORE",
+ "cta_word": "below"
+}
