@@ -1,0 +1,38 @@
+{
+ "title": "Sergeant Reckless",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lead": 0.4,
+ "outro": 1.4,
+ "gap": 0.2,
+ "music": "none",
+ "sources": [
+  "1st Marine Division, 5th Marine Regiment history page 'SSgt Reckless' (marines.mil): Mongolian-breed mare, 1948-1968; Recoilless Rifle Platoon, Anti-Tank Company, 5th Marines; bought October 1952 at a Seoul racetrack; learned routes and worked without a handler; Battle for Outpost Vegas, March 1953; corporal 1953, sergeant 1954, staff sergeant 1959; Purple Heart with gold star (two); statue at the National Museum of the Marine Corps 2013, Camp Pendleton 2016",
+  "Wikipedia, 'Sergeant Reckless': bought 26 Oct 1952 for $250 by Lt. Eric Pedersen from stableboy Kim Huk-moon, who needed money for a prosthetic leg for his sister (land mine); renamed Reckless after the 'recoilless' rifle; ate scrambled eggs, Coca-Cola, poker chips; Outpost Vegas 26-28 March 1953: 51 solo trips in one day, 386 rounds, over 9,000 lb, over 35 miles; wounded twice (over the left eye, left flank); staff sergeant 31 Aug 1959; died 13 May 1968; Quantico statue 26 July 2013",
+  "History.com (Christopher Klein), 'The Four-Legged Marine Who Became a Korean War Hero': $250; owner needed money for his sister's prosthetic leg; named for the 'reckless rifles'; scrambled eggs, Coca-Cola, poker chips; 51 trips at Outpost Vegas, nearly 9,000 lb of ammunition; two shrapnel wounds, two Purple Hearts; sergeant 10 April 1954; statue at the National Museum of the Marine Corps 2013",
+  "Marines.mil press release 'Memorial dedication for Marine Pack Horse, Staff Sgt. Reckless' (Camp Pendleton, 2016)",
+  "Note: weight carried is given as 'over 9,000 lb' (Wikipedia) and 'nearly 9,000 lb' (History.com), so the script says 'about nine thousand pounds'"
+ ],
+ "lines": [
+  {"text": "Why did the United States Marines promote a horse to staff sergeant?", "caps": "A *HORSE | STAFF *SERGEANT?"},
+  {"text": "Korea, nineteen fifty-two.", "caps": "KOREA, *1952"},
+  {"text": "A Marine lieutenant buys a little racehorse for two hundred fifty dollars.", "caps": "A MARINE *LIEUTENANT | A LITTLE *RACEHORSE | FOR *$250"},
+  {"text": "Her owner needed the money for his sister's artificial leg.", "caps": "HER *OWNER | HIS *SISTER'S | ARTIFICIAL *LEG"},
+  {"text": "They name her Reckless, after their recoilless rifles.", "caps": "*RECKLESS | AFTER THEIR *RECOILLESS | *RIFLES"},
+  {"text": "She eats scrambled eggs and drinks Coca-Cola.", "caps": "SCRAMBLED *EGGS | AND *COCA-COLA"},
+  {"text": "And she learns to carry their heavy shells up the hills,", "caps": "SHE *LEARNS | HEAVY *SHELLS | UP THE *HILLS"},
+  {"text": "then walks the routes alone.", "caps": "THEN WALKS | *ALONE"},
+  {"text": "March, nineteen fifty-three. The battle for Outpost Vegas.", "caps": "MARCH *1953 | OUTPOST *VEGAS"},
+  {"text": "In one day, she makes fifty-one trips under fire.", "caps": "IN *ONE DAY | *51 TRIPS | UNDER *FIRE"},
+  {"text": "Three hundred eighty-six shells.", "caps": "*386 SHELLS"},
+  {"text": "About nine thousand pounds.", "caps": "ABOUT *9,000 POUNDS"},
+  {"text": "Shrapnel hits her twice. She keeps going.", "caps": "HIT *TWICE | SHE KEEPS *GOING"},
+  {"text": "That's why she got two Purple Hearts,", "caps": "THAT'S *WHY | TWO PURPLE *HEARTS"},
+  {"text": "and later, the rank of staff sergeant.", "caps": "AND *LATER | STAFF *SERGEANT"},
+  {"text": "Today, she stands in bronze at the Marine Corps museum.", "caps": "*TODAY | IN *BRONZE | MARINE CORPS *MUSEUM"},
+  {"text": "Subscribe for a new true war story every day.", "caps": "*SUBSCRIBE | TRUE WAR *STORY | EVERY *DAY"},
+  {"text": "Which animal of war should I cover next? Comment below.", "caps": "WHICH *ANIMAL | *NEXT? | COMMENT *BELOW"}
+ ],
+ "cta": "SUBSCRIBE FOR MORE",
+ "cta_word": "below"
+}
