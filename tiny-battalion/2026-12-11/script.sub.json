@@ -1,0 +1,97 @@
+{
+ "title": "The One-Eyed Canadian of Zwolle",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lead": 0.4,
+ "outro": 1.4,
+ "gap": 0.2,
+ "music": "none",
+ "sources": [
+  "The Canadian Encyclopedia, 'Léo Major' (born 23 Jan 1921 New Bedford, Mass., raised in Montreal, died 12 Oct 2008; Régiment de la Chaudière; phosphorus grenade in Normandy left him partially blind in his left eye; refused to leave, wore an eye patch, said a sniper needed only his right eye; Zwolle, ~50,000 people, 13-14 April 1945, scouted with Cpl Wilfrid Arsenault, Arsenault killed; two Sten guns and grenades; fired and threw grenades for hours so the Germans believed a large force was attacking; DCM; Korea, Royal 22e Régiment, second DCM, only Canadian awarded the DCM in two separate wars)",
+  "Wikipedia, 'Léo Major' (lost the eye days after D-Day, said he 'looked like a pirate'; shelling called off and the regiment entered Zwolle the next day without firing a shot; disputes: Trouw and Dirk Staat of the Nationaal Militair Museum say the Germans had mostly already left and the solo-assault story is exaggerated; DCM recommendation 20 May 1945; bar for Korea, Nov 1951, gazetted 12 Feb 1952)",
+  "Britannica, 'Leo Major'",
+  "CBC News, 'Leo Major: Montreal WW II hero honoured as Dutch town's saviour' (2018)",
+  "Veterans Affairs Canada, Léo Major profile",
+  "City of Zwolle / CBC: honorary citizenship 14 April 2005, Leo Majorlaan street"
+ ],
+ "lines": [
+  {
+   "text": "What would you do with one eye, two guns, and an enemy-held city?",
+   "caps": "ONE *EYE | TWO *GUNS"
+  },
+  {
+   "text": "Meet Leo Major, from Canada.",
+   "caps": "LEO *MAJOR | FROM *CANADA"
+  },
+  {
+   "text": "Days after D-Day, a grenade blast hurt his left eye.",
+   "caps": "DAYS AFTER *D-DAY | HIS LEFT *EYE"
+  },
+  {
+   "text": "He refused to go home, and wore an eye patch.",
+   "caps": "HE *REFUSED | AN EYE *PATCH"
+  },
+  {
+   "text": "April, nineteen forty-five. Germans hold the Dutch city of Zwolle.",
+   "caps": "APRIL *1945 | GERMANS HOLD *ZWOLLE"
+  },
+  {
+   "text": "He and his friend Willie go in at night to scout it,",
+   "caps": "HIS FRIEND *WILLIE | AT *NIGHT"
+  },
+  {
+   "text": "but Willie is killed.",
+   "caps": "BUT WILLIE IS *KILLED"
+  },
+  {
+   "text": "So Leo goes on alone,",
+   "caps": "LEO GOES ON *ALONE"
+  },
+  {
+   "text": "with two Sten guns and a sack of grenades.",
+   "caps": "TWO *STEN GUNS | A SACK OF *GRENADES"
+  },
+  {
+   "text": "For hours, he fires and blasts, like a whole army had arrived.",
+   "caps": "FOR *HOURS | A WHOLE *ARMY"
+  },
+  {
+   "text": "By morning, the Germans are gone.",
+   "caps": "BY *MORNING | THE GERMANS ARE *GONE"
+  },
+  {
+   "text": "His regiment walks in without a shot.",
+   "caps": "WITHOUT A *SHOT"
+  },
+  {
+   "text": "Some Dutch historians say most Germans had already left.",
+   "caps": "SOME *HISTORIANS | ALREADY *LEFT"
+  },
+  {
+   "text": "But he got the Distinguished Conduct Medal,",
+   "caps": "DISTINGUISHED CONDUCT *MEDAL"
+  },
+  {
+   "text": "then won it again in Korea,",
+   "caps": "AGAIN IN *KOREA"
+  },
+  {
+   "text": "the only Canadian to win it in two wars.",
+   "caps": "THE *ONLY CANADIAN | IN TWO *WARS"
+  },
+  {
+   "text": "And Zwolle made him an honorary citizen.",
+   "caps": "*ZWOLLE | HONORARY *CITIZEN"
+  },
+  {
+   "text": "Subscribe for a new true war story every day.",
+   "caps": "*SUBSCRIBE | A TRUE WAR *STORY | EVERY *DAY"
+  },
+  {
+   "text": "Which country should I cover next? Comment below.",
+   "caps": "WHICH *COUNTRY | *NEXT? | COMMENT *BELOW"
+  }
+ ],
+ "cta": "SUBSCRIBE FOR MORE",
+ "cta_word": "below"
+}
