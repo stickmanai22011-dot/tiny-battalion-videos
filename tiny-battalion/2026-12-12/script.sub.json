@@ -1,0 +1,96 @@
+{
+ "title": "The Australian Who Retook His Trench Alone",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lead": 0.4,
+ "outro": 1.4,
+ "gap": 0.2,
+ "music": "none",
+ "sources": [
+  "Australian War Memorial, 'Fifty Australians: Bert Jacka' (VC for repelling a Turkish counter-attack at Gallipoli, 19 May 1915, first VC won by an Australian in the war; MC for Pozieres, Aug 1916; bar to MC Bullecourt 1917; badly gassed 1918; Bean: 'Everyone who knows the facts, knows Jacka earned the Victoria Cross three times'; died 17 Jan 1932; eight VC holders as pallbearers)",
+  "Australian War Memorial, schools case study 'Albert Jacka' (one of five men guarding Courtney's Post; leapt into the trench and single-handedly killed seven Turkish soldiers; held the trench alone for the rest of the night; Pozieres: rescued a group of recently captured Australians, severely wounded; died of kidney disease aged 39; 6,000+ filed past his coffin; eight VC recipients carried the coffin)",
+  "DVA Anzac Portal, 'Albert (Bert) Jacka' (VC citation: holding the trench with four other men, all killed or wounded, seven Turks occupied it, he attacked alone; Pozieres: rallied his men, charged, freed recently captured Australians, about fifty Germans surrendered; Bean: 'the most dramatic and effective act of individual audacity in the history of the AIF'; died 17 Jan 1932)",
+  "Wikipedia, 'Albert Jacka' (born 10 Jan 1893 near Winchelsea, Victoria; worked for the Victorian State Forests Department; Pozieres 7 Aug 1916: seven men of his platoon, about forty Australians taken prisoner, wounded seven times, fifty Germans captured; mayor of St Kilda 1930-31; died aged 39)",
+  "Australian Dictionary of Biography, 'Jacka, Albert (1893-1932)'"
+ ],
+ "lines": [
+  {
+   "text": "What would you do if seven enemy soldiers took your trench?",
+   "caps": "SEVEN *ENEMY | YOUR *TRENCH?"
+  },
+  {
+   "text": "Meet Albert Jacka, from Australia.",
+   "caps": "ALBERT *JACKA | FROM *AUSTRALIA"
+  },
+  {
+   "text": "May, nineteen fifteen. Gallipoli.",
+   "caps": "MAY *1915 | *GALLIPOLI"
+  },
+  {
+   "text": "He and four mates hold a trench.",
+   "caps": "FOUR *MATES | HOLD A *TRENCH"
+  },
+  {
+   "text": "His mates are hit, and seven Turks jump in.",
+   "caps": "HIS MATES ARE *HIT | *SEVEN JUMP IN"
+  },
+  {
+   "text": "So Jacka climbs out, circles round,",
+   "caps": "HE CLIMBS *OUT | CIRCLES *ROUND"
+  },
+  {
+   "text": "and jumps back in, alone.",
+   "caps": "JUMPS BACK *IN | *ALONE"
+  },
+  {
+   "text": "He holds it all night.",
+   "caps": "HE HOLDS IT | ALL *NIGHT"
+  },
+  {
+   "text": "Australia's first Victoria Cross of the war.",
+   "caps": "AUSTRALIA'S *FIRST | VICTORIA *CROSS"
+  },
+  {
+   "text": "Then in France, Germans overrun his line,",
+   "caps": "THEN IN *FRANCE | GERMANS *OVERRUN"
+  },
+  {
+   "text": "and capture about forty Australians.",
+   "caps": "ABOUT *40 | *CAPTURED"
+  },
+  {
+   "text": "Jacka charges out with just seven men.",
+   "caps": "JACKA *CHARGES | JUST *7 MEN"
+  },
+  {
+   "text": "He's hit seven times, but keeps going.",
+   "caps": "HIT *7 TIMES | KEEPS *GOING"
+  },
+  {
+   "text": "The prisoners are freed, and about fifty Germans surrender.",
+   "caps": "PRISONERS *FREED | ABOUT *50 | *SURRENDER"
+  },
+  {
+   "text": "Historian Charles Bean said he earned the Victoria Cross three times.",
+   "caps": "CHARLES *BEAN | *3 TIMES"
+  },
+  {
+   "text": "He died in nineteen thirty-two, aged thirty-nine,",
+   "caps": "*1932 | AGED *39"
+  },
+  {
+   "text": "and eight Victoria Cross holders carried his coffin.",
+   "caps": "*8 VC HOLDERS | CARRIED HIS *COFFIN"
+  },
+  {
+   "text": "Subscribe for a new true war story every day.",
+   "caps": "*SUBSCRIBE | A TRUE WAR *STORY | EVERY *DAY"
+  },
+  {
+   "text": "Which country should I cover next? Comment below.",
+   "caps": "WHICH *COUNTRY | *NEXT? | COMMENT *BELOW"
+  }
+ ],
+ "cta": "SUBSCRIBE FOR MORE",
+ "cta_word": "below"
+}
