@@ -1,0 +1,99 @@
+{
+ "title": "The Man Who Never Was",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lead": 0.4,
+ "outro": 1.4,
+ "gap": 0.2,
+ "music": "none",
+ "sources": [
+  "Wikipedia, 'Operation Mincemeat': Sicily the obvious target; body of Glyndwr Michael dressed as Capt (acting Major) William Martin, Royal Marines; pocket litter incl. photo and two love letters from fiancee 'Pam', London theatre ticket stubs, Lloyds Bank letter about a GBP 79 overdraft; briefcase chained to his belt with the Nye letter (Greece) and Mountbatten letter (Sardinia joke); HMS Seraph surfaced 4:15 am 30 April 1943 off Huelva, found by a local fisherman ~9:30 am; papers passed to German intelligence; Hitler ordered 1st Panzer Division from France to Greece (Salonika); Hollis to Churchill: 'Mincemeat swallowed rod, line and sinker by the right people'; invasion of Sicily 9/10 July 1943",
+  "Imperial War Museums, 'The War on Paper: Operation Mincemeat': planned by Ewen Montagu and Charles Cholmondeley; body launched from HMS Seraph early on 30 April 1943 off southern Spain; fake papers said Greece and Sardinia, Sicily a feint; Germans reinforced Sardinia and moved divisions to Greece/Balkans; Sicily invaded July 1943",
+  "The National WWII Museum, 'Secret Agents, Secret Armies: Operation Mincemeat': Glyndwr Michael, homeless Welshman; love letters, ticket stubs; fisherman found the body at Huelva 30 April; 1st Panzer Division moved from France to Greece; real name added to the grave at Huelva (1997/1998 accounts differ)",
+  "Wikipedia, 'William Martin (Royal Marines officer)': Glyndwr Michael born 1907 Aberbargoed, died London January 1943; buried Nuestra Senora de la Soledad cemetery, Huelva; inscription naming Glyndwr Michael added 1998"
+ ],
+ "lines": [
+  {
+   "text": "Why would you dress a dead man as a British major and float him to Spain?",
+   "caps": "A *DEAD MAN | FLOAT HIM TO *SPAIN"
+  },
+  {
+   "text": "Nineteen forty-three. The Allies want Sicily,",
+   "caps": "*1943 | THEY WANT *SICILY"
+  },
+  {
+   "text": "but the Germans expect that.",
+   "caps": "THE GERMANS | *EXPECT IT"
+  },
+  {
+   "text": "So British intelligence cooks up a trick.",
+   "caps": "BRITISH *INTELLIGENCE | A *TRICK"
+  },
+  {
+   "text": "They take the body of a Welshman,",
+   "caps": "A *WELSHMAN"
+  },
+  {
+   "text": "Glindoor Michael, and make him Major William Martin.",
+   "caps": "GLYNDWR *MICHAEL | MAJOR *WILLIAM MARTIN"
+  },
+  {
+   "text": "His pockets get a fake life:",
+   "caps": "A FAKE *LIFE"
+  },
+  {
+   "text": "love letters from Pam,",
+   "caps": "LOVE *LETTERS | FROM *PAM"
+  },
+  {
+   "text": "theatre tickets, an overdraft letter.",
+   "caps": "THEATRE *TICKETS | *OVERDRAFT"
+  },
+  {
+   "text": "Chained to him, a briefcase of fake secrets:",
+   "caps": "A *BRIEFCASE | FAKE *SECRETS"
+  },
+  {
+   "text": "the attack will hit Greece and Sardinia.",
+   "caps": "*GREECE | AND *SARDINIA"
+  },
+  {
+   "text": "April thirtieth: a submarine drops him off Spain.",
+   "caps": "APRIL *30 | OFF *SPAIN"
+  },
+  {
+   "text": "A fisherman finds him. The letters reach the Germans.",
+   "caps": "A *FISHERMAN | THE *GERMANS"
+  },
+  {
+   "text": "Hitler buys it.",
+   "caps": "HITLER *BUYS IT"
+  },
+  {
+   "text": "He moves a panzer division from France to Greece.",
+   "caps": "A *PANZER DIVISION | FRANCE TO *GREECE"
+  },
+  {
+   "text": "In July, the Allies land on Sicily.",
+   "caps": "IN *JULY | *SICILY"
+  },
+  {
+   "text": "Churchill was told: Mincemeat swallowed rod, line and sinker.",
+   "caps": "*MINCEMEAT | ROD, LINE | AND *SINKER"
+  },
+  {
+   "text": "His grave in Welva carries both names.",
+   "caps": "HIS GRAVE IN *HUELVA | BOTH *NAMES"
+  },
+  {
+   "text": "Subscribe for a new true war story every day.",
+   "caps": "*SUBSCRIBE | TRUE WAR *STORY | EVERY *DAY"
+  },
+  {
+   "text": "Would you have believed Major Martin? Comment below.",
+   "caps": "WOULD YOU HAVE | *BELIEVED HIM? | COMMENT *BELOW"
+  }
+ ],
+ "cta": "SUBSCRIBE FOR MORE",
+ "cta_word": "below"
+}
