@@ -1,0 +1,95 @@
+{
+ "title": "The American Medic Who Went Into Battle Without a Gun",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lead": 0.4,
+ "outro": 1.4,
+ "gap": 0.2,
+ "music": "none",
+ "sources": [
+  "National WWII Museum, 'Private First Class Desmond Thomas Doss: Medal of Honor' (medical detachment, 307th Infantry, 77th Division; refused to hold a rifle; boots thrown at him as he prayed; an officer tried to court-martial him; escarpment roughly 400 feet high, top 35 feet overhanging; retreat order 5 May 1945; lowered men with a rope; Medal of Honor from President Truman, 12 Oct 1945; first conscientious objector to receive it)",
+  "U.S. Army, army.mil, 'Pfc. Desmond Doss: The unlikely hero behind Hacksaw Ridge' (Seventh-day Adventist, noncombatant; rope sling down a ~400 ft cliff; reportedly prayed 'Dear God, let me get just one more man'; grenade wound, sniper shattered his arm; died 2006 aged 87)",
+  "Wikipedia / Wikiwand, 'Desmond Doss' (born 7 Feb 1919, died 23 March 2006; 'estimates range from 50 to 100', commonly 75; crawled off the litter so bearers would treat another man first; crawled 300 yards)",
+  "Medal of Honor citation, via National Archives DocsTeach and the Congressional Medal of Honor Society (rope-supported litter down the face of a cliff; approx. 75 casualties)"
+ ],
+ "lines": [
+  {
+   "text": "What would you do if your own unit called you a coward for refusing a gun?",
+   "caps": "YOUR OWN *UNIT | CALLED YOU A *COWARD | FOR REFUSING A *GUN?"
+  },
+  {
+   "text": "Meet Desmond Doss, an American army medic.",
+   "caps": "*MEET... | AN ARMY *MEDIC"
+  },
+  {
+   "text": "Because of his faith, he refused to even carry a rifle.",
+   "caps": "HIS *FAITH | NO *RIFLE"
+  },
+  {
+   "text": "In training, men threw boots at him while he prayed.",
+   "caps": "THEY THREW *BOOTS | WHILE HE *PRAYED"
+  },
+  {
+   "text": "May, nineteen forty-five. Okinawa.",
+   "caps": "MAY *1945 | *OKINAWA"
+  },
+  {
+   "text": "His unit climbs a cliff about four hundred feet high.",
+   "caps": "A *CLIFF | *400 FEET HIGH"
+  },
+  {
+   "text": "Then the order comes to pull back,",
+   "caps": "PULL *BACK"
+  },
+  {
+   "text": "and dozens of wounded men are left on top.",
+   "caps": "*DOZENS | OF *WOUNDED | LEFT ON *TOP"
+  },
+  {
+   "text": "Doss stays.",
+   "caps": "DOSS *STAYS"
+  },
+  {
+   "text": "Under fire, he ties each man into a rope sling,",
+   "caps": "UNDER *FIRE | A ROPE *SLING"
+  },
+  {
+   "text": "and lowers him down the cliff, one by one.",
+   "caps": "DOWN THE *CLIFF | ONE BY *ONE"
+  },
+  {
+   "text": "He reportedly prayed, Dear God, let me get just one more man.",
+   "caps": "HE *PRAYED | JUST ONE *MORE"
+  },
+  {
+   "text": "Accounts differ, from fifty to a hundred men.",
+   "caps": "ACCOUNTS *DIFFER | *50 | TO *100"
+  },
+  {
+   "text": "Most say about seventy-five.",
+   "caps": "MOST SAY *75"
+  },
+  {
+   "text": "Weeks later, he's wounded himself, and gives up his stretcher to another man.",
+   "caps": "*WOUNDED | GIVES UP HIS *STRETCHER | TO ANOTHER *MAN"
+  },
+  {
+   "text": "He got the Medal of Honor,",
+   "caps": "MEDAL OF *HONOR"
+  },
+  {
+   "text": "the first conscientious objector to receive it.",
+   "caps": "THE *FIRST | CONSCIENTIOUS *OBJECTOR"
+  },
+  {
+   "text": "Subscribe for a new true war story every day.",
+   "caps": "*SUBSCRIBE | A TRUE WAR *STORY | EVERY *DAY"
+  },
+  {
+   "text": "Which country should I cover next? Comment below.",
+   "caps": "WHICH *COUNTRY | *NEXT? | COMMENT *BELOW"
+  }
+ ],
+ "cta": "SUBSCRIBE FOR MORE",
+ "cta_word": "below"
+}
