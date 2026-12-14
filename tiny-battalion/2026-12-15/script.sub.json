@@ -1,0 +1,91 @@
+{
+ "title": "The Japanese Soldier Who Kept Fighting for 29 Years",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lead": 0.4,
+ "outro": 1.4,
+ "gap": 0.2,
+ "music": "none",
+ "sources": [
+  "Wikipedia, 'Hiroo Onoda': born 19 March 1922; second lieutenant, Imperial Japanese Army; Nakano School (Futamata) guerrilla training; sent to Lubang Island, Philippines, 26 December 1944; orders not to surrender or take his own life; hid with three men (Akatsu surrendered 1950, Shimada killed 1954, Kozuka killed 1972); October 1945 leaflet 'The war ended on 15 August' judged propaganda; family letters and photos dropped 1952 thought a trick; allegedly killed up to 30 people (Filipino media / Looc council); Norio Suzuki met him 20 February 1974 ('Lieutenant Onoda, a panda, and the abominable snowman, in that order'); Maj. Yoshimi Taniguchi flew to Lubang and relieved him 9 March 1974; surrendered sword, rifle and ammunition 10 March 1974; pardoned by Marcos; died 16 January 2014 aged 91",
+  "CBS News / AP, 'WWII soldier who hid in jungle for 29 years dies at 91' (17 Jan 2014): came out of hiding in March 1974, 29 years after WWII ended; leaflets dropped urging surrender; met Norio Suzuki 20 Feb 1974; former commander Maj. Yoshimi Taniguchi flown to Lubang to reverse his 1945 orders; surrendered in his uniform with cap and sword",
+  "USNI News, 'Japanese Soldier Who Surrendered 29 Years After World War II Dies at 91' (17 Jan 2014): lieutenant, intelligence officer, Lubang 1944, surrendered after Maj. Taniguchi ordered him to cease all combat activities; three companions' fates",
+  "Wikipedia, 'Norio Suzuki (explorer)': the traveller who found Onoda in 1974"
+ ],
+ "lines": [
+  {
+   "text": "Why did one Japanese soldier keep fighting for twenty-nine years after World War Two ended?",
+   "caps": "WHY DID ONE *SOLDIER | KEEP *FIGHTING | FOR *29 YEARS?"
+  },
+  {
+   "text": "Meet Hiroo Onoda, an army lieutenant.",
+   "caps": "HIROO *ONODA | ARMY *LIEUTENANT"
+  },
+  {
+   "text": "In nineteen forty-four, he's sent to the Philippines,",
+   "caps": "*1944 | THE *PHILIPPINES"
+  },
+  {
+   "text": "with one order: never surrender.",
+   "caps": "ONE *ORDER | NEVER *SURRENDER"
+  },
+  {
+   "text": "He hides in the jungle with three men.",
+   "caps": "HE *HIDES | WITH *3 MEN"
+  },
+  {
+   "text": "Then leaflets say the war is over.",
+   "caps": "*LEAFLETS | THE WAR IS *OVER"
+  },
+  {
+   "text": "Onoda thinks they're a trick.",
+   "caps": "A *TRICK"
+  },
+  {
+   "text": "So he keeps going, year after year.",
+   "caps": "HE KEEPS *GOING | YEAR AFTER *YEAR"
+  },
+  {
+   "text": "Letters from his family? Fake, he decides.",
+   "caps": "FAMILY *LETTERS? | *FAKE"
+  },
+  {
+   "text": "Sadly, islanders die in clashes, up to thirty by some counts.",
+   "caps": "*ISLANDERS DIE | UP TO *30 | BY SOME *COUNTS"
+  },
+  {
+   "text": "In nineteen seventy-four, a young traveler finds him.",
+   "caps": "*1974 | A YOUNG *TRAVELER | *FINDS HIM"
+  },
+  {
+   "text": "Norio Suzuki was looking for Onoda, a panda, and the Yeti.",
+   "caps": "LOOKING FOR *ONODA | A *PANDA | THE *YETI"
+  },
+  {
+   "text": "But he won't quit without his commander's order.",
+   "caps": "WON'T *QUIT | WITHOUT HIS *COMMANDER'S | *ORDER"
+  },
+  {
+   "text": "So his old commander flies out, and orders him to stop.",
+   "caps": "HIS OLD *COMMANDER | FLIES *OUT | ORDERS HIM TO *STOP"
+  },
+  {
+   "text": "After twenty-nine years, Onoda hands over his sword.",
+   "caps": "AFTER *29 YEARS | HIS *SWORD"
+  },
+  {
+   "text": "He lived to ninety-one.",
+   "caps": "HE LIVED TO *91"
+  },
+  {
+   "text": "Subscribe for a new true war story every day.",
+   "caps": "*SUBSCRIBE | A TRUE WAR *STORY | EVERY *DAY"
+  },
+  {
+   "text": "Which country should I cover next? Comment below.",
+   "caps": "WHICH *COUNTRY | *NEXT? | COMMENT *BELOW"
+  }
+ ],
+ "cta": "SUBSCRIBE FOR MORE",
+ "cta_word": "below"
+}
