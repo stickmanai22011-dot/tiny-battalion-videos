@@ -1,0 +1,105 @@
+{
+ "title": "The Bat Bomb",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lead": 0.4,
+ "outro": 1.4,
+ "gap": 0.2,
+ "music": "none",
+ "sources": [
+  "U.S. Army (army.mil), Dr. Conrad Crane, US Army Military History Institute, 'Bats Over Tokyo' (2008): Pennsylvania dentist Lytle S. Adams wrote to FDR 12 Jan 1942; FDR's note: he 'is not a nut'; Dr. Louis Fieser built the 17.5 g napalm device with a timer; during a photo opportunity for a training film in 1943 hibernating bats woke and burned down most of the buildings of Carlsbad Auxiliary Army Airfield; tests showed ten times more fires than an equal load of regular fire bombs; Navy discontinued it in spring 1944",
+  "National Park Service, 'Bat Bombs and Balloons on Fire': the New Mexico sun revived the bats as they were photographed; they roosted in the control tower, hangars, offices and barracks; most of the facilities went up in flames",
+  "Smithsonian Air & Space, 'Kamikaze Bats': six bats with live bombs, filmed, escaped; barracks caught fire; fire equipment had been skipped to keep the project secret; Fieser: 'We made a little mistake out there.'",
+  "Wikipedia, 'Bat bomb': Adams got the idea after visiting Carlsbad Caverns; 26 trays, 1,040 bats per canister, parachute at 4,000 ft; Carlsbad fire 15 May 1943; Dugway test: 3,625-4,748 fires per load vs 167-400 for regular bombs; about $2 million; cancelled by Adm. King; never used in combat",
+  "Air & Space Forces Magazine, 'The Bat Bombers' and Defense Media Network: smaller version of the accident (a hangar and a general's car), so the voice and the screen say accounts differ; about $2 million; King cancelled it when it would not be ready until mid-1945",
+  "Air Force Test Center history office, 'May 2, 1943': canister of over a thousand compartments, opens at about 1,000 ft, bats roost in wooden buildings, timed incendiaries"
+ ],
+ "lines": [
+  {
+   "text": "Why would you strap a fire bomb to a live bat in nineteen forty-three?",
+   "caps": "A FIRE *BOMB | ON A *BAT"
+  },
+  {
+   "text": "It was a dentist's idea. Lytle Adams,",
+   "caps": "A *DENTIST'S IDEA | LYTLE *ADAMS"
+  },
+  {
+   "text": "fresh from a cave full of bats.",
+   "caps": "A *CAVE | FULL OF *BATS"
+  },
+  {
+   "text": "He writes to the White House.",
+   "caps": "THE *WHITE HOUSE"
+  },
+  {
+   "text": "Roosevelt's note: this man is not a nut.",
+   "caps": "*ROOSEVELT'S NOTE | THIS MAN IS | NOT A *NUT"
+  },
+  {
+   "text": "The plan: drop a bomb case over Japan.",
+   "caps": "THE *PLAN | DROP A *BOMB CASE | OVER *JAPAN"
+  },
+  {
+   "text": "Inside, a thousand bats, chilled to sleep,",
+   "caps": "A *THOUSAND BATS | *CHILLED TO SLEEP"
+  },
+  {
+   "text": "each with a tiny napalm bomb on a timer.",
+   "caps": "A TINY *NAPALM BOMB | ON A *TIMER"
+  },
+  {
+   "text": "They wake, hide under wooden roofs,",
+   "caps": "THEY *WAKE | UNDER *ROOFS"
+  },
+  {
+   "text": "and the timers do the rest.",
+   "caps": "THE *TIMERS"
+  },
+  {
+   "text": "But when the Army films a live test,",
+   "caps": "THE ARMY *FILMS | A *LIVE TEST"
+  },
+  {
+   "text": "six bats warm up, and fly off,",
+   "caps": "*SIX BATS | WARM *UP | AND FLY *OFF"
+  },
+  {
+   "text": "straight into the airfield's own buildings.",
+   "caps": "INTO THEIR *OWN | *BUILDINGS"
+  },
+  {
+   "text": "Accounts differ, but an Army historian says most burned down.",
+   "caps": "ACCOUNTS *DIFFER | AN ARMY *HISTORIAN | MOST BURNED *DOWN"
+  },
+  {
+   "text": "No fire trucks. The test was secret.",
+   "caps": "NO FIRE *TRUCKS | IT WAS *SECRET"
+  },
+  {
+   "text": "The bomb's designer said: we made a little mistake out there.",
+   "caps": "THE *DESIGNER SAID | A LITTLE *MISTAKE"
+  },
+  {
+   "text": "Crazier still, later tests said it worked.",
+   "caps": "*CRAZIER STILL | IT *WORKED"
+  },
+  {
+   "text": "In nineteen forty-four, the Navy cancels it.",
+   "caps": "IN *1944 | THE NAVY | *CANCELS IT"
+  },
+  {
+   "text": "No bat ever went to war.",
+   "caps": "NO *BAT | WENT TO *WAR"
+  },
+  {
+   "text": "Subscribe for a new true war story every day.",
+   "caps": "*SUBSCRIBE | TRUE WAR *STORY | EVERY *DAY"
+  },
+  {
+   "text": "Would you have trusted the bats? Comment below.",
+   "caps": "WOULD YOU HAVE | *TRUSTED THE BATS? | COMMENT *BELOW"
+  }
+ ],
+ "cta": "SUBSCRIBE FOR MORE",
+ "cta_word": "below"
+}
