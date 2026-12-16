@@ -1,0 +1,100 @@
+{
+ "title": "The Finnish Sniper Who Fought With Snow in His Mouth",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lead": 0.4,
+ "outro": 1.4,
+ "gap": 0.2,
+ "music": "none",
+ "sources": [
+  "Wikipedia, 'Simo Häyhä': born 17 December 1905, Rautjärvi; farmer; 160 cm (5 ft 3 in); Infantry Regiment 34, 6th Company, Battle of Kollaa; temperatures −40 to −20 °C; generally regarded as the deadliest sniper in history; white camouflage, in position before dawn until after sunset; packed dense snow mounds to reduce the puff of snow from the muzzle blast; preferred iron sights (lower profile, no lens reflection, no fogging); kept snow in his mouth to hide his breath; counts differ: 219 (division commander, rifle) and 259 (chaplain's diary, rifle), historian Risto Marjomaa 'more than two hundred', his own memoir about 500; wounded by an explosive bullet 6 March 1940 (another passage: 7 March); left on a pile of bodies until someone saw his foot move; regained consciousness 13 March, the day peace was declared; read of his own death in a newspaper and wrote to correct it; 1998: 'Practice'; 'White Death' nickname probably a later Finnish one; died 1 April 2002 aged 96",
+  "HistoryNet, 'Valor: Finland's White Death': 505 confirmed (unofficial total higher); iron sights because a telescopic sight reflects sunlight and fogs; packed his mouth with snow so his breath did not steam; hit by a dumdum bullet; coma, woke 13 March, the day the Winter War ended; died 1 April 2002 aged 96",
+  "Warfare History Network, 'Finnish Sniper Simo Häyhä': about 5'3\", farm family, open iron sights, snow in mouth, counts from 219 and 259 to 505 and 542, wounded 6 March 1940, seen moving among the dead",
+  "War History Online: read the report of his own death in the newspaper while recovering in hospital",
+  "Damn Interesting, 'White Death': woke just after the Moscow Peace Treaty; 'Practice'; died 2002 aged 96"
+ ],
+ "lines": [
+  {
+   "text": "Why did the deadliest sniper of nineteen forty fight with snow in his mouth?",
+   "caps": "WHY DID THE *DEADLIEST | SNIPER OF *1940 | FIGHT WITH *SNOW | IN HIS *MOUTH?"
+  },
+  {
+   "text": "Meet Simo Hayha, a farmer from Finland.",
+   "caps": "MEET *SIMO | A *FARMER | FROM *FINLAND"
+  },
+  {
+   "text": "In nineteen thirty-nine, the Soviet Union invades.",
+   "caps": "IN *1939 | THE SOVIET *UNION | *INVADES"
+  },
+  {
+   "text": "That winter gets as cold as minus forty.",
+   "caps": "THAT *WINTER | AS COLD AS *-40"
+  },
+  {
+   "text": "So Simo turns the cold into a weapon.",
+   "caps": "SIMO *TURNS | THE *COLD | INTO A *WEAPON"
+  },
+  {
+   "text": "He digs in before dawn, dressed all in white.",
+   "caps": "HE *DIGS IN | BEFORE *DAWN | ALL IN *WHITE"
+  },
+  {
+   "text": "He packs the snow, so no puff gives him away.",
+   "caps": "HE PACKS THE *SNOW | SO NO *PUFF | GIVES HIM *AWAY"
+  },
+  {
+   "text": "No scope, because glass can flash in the sun.",
+   "caps": "NO *SCOPE | BECAUSE *GLASS | CAN *FLASH"
+  },
+  {
+   "text": "And the snow in his mouth? It hides his breath.",
+   "caps": "THE *SNOW | IN HIS *MOUTH? | IT HIDES HIS *BREATH"
+  },
+  {
+   "text": "How many did he shoot? Accounts differ,",
+   "caps": "HOW *MANY? | ACCOUNTS *DIFFER"
+  },
+  {
+   "text": "from over two hundred to over five hundred.",
+   "caps": "FROM OVER *200 | TO OVER *500"
+  },
+  {
+   "text": "Then, in March, an exploding bullet hits his jaw.",
+   "caps": "THEN, IN *MARCH | AN EXPLODING *BULLET | HITS HIS *JAW"
+  },
+  {
+   "text": "He's left for dead, until someone sees him move.",
+   "caps": "LEFT FOR *DEAD | UNTIL *SOMEONE | SEES HIM *MOVE"
+  },
+  {
+   "text": "He wakes up a week later, the day the war ends.",
+   "caps": "HE *WAKES UP | A *WEEK LATER | THE *DAY | THE WAR *ENDS"
+  },
+  {
+   "text": "Then he reads in a newspaper that he's dead.",
+   "caps": "HE *READS | IN A *NEWSPAPER | THAT HE'S *DEAD"
+  },
+  {
+   "text": "So he writes in to correct them.",
+   "caps": "HE *WRITES IN | TO *CORRECT THEM"
+  },
+  {
+   "text": "And the secret of his aim? One word: practice.",
+   "caps": "THE *SECRET | OF HIS *AIM? | ONE *WORD: | *PRACTICE"
+  },
+  {
+   "text": "He lived to ninety-six.",
+   "caps": "HE LIVED TO *96"
+  },
+  {
+   "text": "Subscribe for a new true war story every day.",
+   "caps": "*SUBSCRIBE | A TRUE WAR *STORY | EVERY *DAY"
+  },
+  {
+   "text": "Which country should I cover next? Comment below.",
+   "caps": "WHICH *COUNTRY | *NEXT? | COMMENT *BELOW"
+  }
+ ],
+ "cta": "SUBSCRIBE FOR MORE",
+ "cta_word": "below"
+}
