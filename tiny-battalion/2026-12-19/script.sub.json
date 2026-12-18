@@ -1,0 +1,112 @@
+{
+ "title": "The French Soldier Who Fell Asleep and Nearly Got Shot",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lead": 0.4,
+ "outro": 1.4,
+ "gap": 0.2,
+ "music": "none",
+ "sources": [
+  "Wikipedia, 'Albert Severin Roche' (5 Mar 1895 Reauville, Drome - 14 Apr 1939 Avignon): rejected as too small, ran away to enlist Aug 1914; 27th Bataillon de Chasseurs Alpins from 3 July 1915; wounded nine times; 1,180 prisoners; nearly executed for abandoning his post during the Second Battle of the Aisne (1917), cleared when his captain came out of a coma; 27 Nov 1918 Strasbourg, presented to the crowd by Foch; still a second-class private",
+  "Theatrum Belli, '5 mars 1895: naissance d'Albert Roche, premier soldat de France': 1.58 m; Sudel trench, Alsace, only survivor of his section, fired the dead men's Lebel rifles in turn until the Germans withdrew; captured with his wounded lieutenant, took a pistol, brought back 42 prisoners with the lieutenant on his back; Chemin des Dames: crawled about six hours to find his captain and about four to bring him back, fell asleep in a lookout hole, arrested for abandoning his post, led out to be shot, saved at the last moment by a runner sent by the captain; about 1,180 prisoners credited; first soldier of France",
+  "Souvenir74 (after the Musee des Troupes de montagne): 1.58 m, ten Lebel rifles fired in turn, 42 prisoners, abandon de poste, 'quelques 1180' prisoners, Foch",
+  "The Connexion: rejected as too short; wounded nine times, 'said to have' captured more than 1,180; Foch called him the first soldier; La Poste stamp June 2018",
+  "War History Online: 5 ft 2; ran away Aug 1914; six hours + four hours; firing squad reprieve by messenger; 27 Nov 1918"
+ ],
+ "lines": [
+  {
+   "text": "Why did France nearly shoot the man with eleven hundred and eighty prisoners?",
+   "caps": "WHY DID *FRANCE | NEARLY *SHOOT | THE *MAN"
+  },
+  {
+   "text": "Meet Albert Roche, a farm boy.",
+   "caps": "MEET *ALBERT | A *FARM BOY"
+  },
+  {
+   "text": "The army says he's too small.",
+   "caps": "THE *ARMY SAYS | HE'S TOO *SMALL"
+  },
+  {
+   "text": "So he runs away, and joins up anyway.",
+   "caps": "SO HE *RUNS AWAY | AND *JOINS UP | *ANYWAY"
+  },
+  {
+   "text": "In Alsace, shells wipe out his section.",
+   "caps": "IN *ALSACE | *SHELLS | *WIPE OUT | HIS *SECTION"
+  },
+  {
+   "text": "So he lines up their rifles,",
+   "caps": "SO HE *LINES UP | THEIR *RIFLES"
+  },
+  {
+   "text": "and fires them one by one.",
+   "caps": "AND *FIRES THEM | *ONE BY ONE"
+  },
+  {
+   "text": "The Germans think the trench is full, and leave.",
+   "caps": "THE GERMANS *THINK | THE TRENCH IS *FULL | AND *LEAVE"
+  },
+  {
+   "text": "Later, he's captured with his lieutenant.",
+   "caps": "LATER HE'S *CAPTURED | WITH HIS *LIEUTENANT"
+  },
+  {
+   "text": "He grabs a pistol, breaks out,",
+   "caps": "HE GRABS A *PISTOL | *BREAKS OUT"
+  },
+  {
+   "text": "and carries the lieutenant back,",
+   "caps": "AND *CARRIES | THE LIEUTENANT *BACK"
+  },
+  {
+   "text": "with forty-two prisoners.",
+   "caps": "WITH *42 | *PRISONERS"
+  },
+  {
+   "text": "In nineteen seventeen, his captain is hit.",
+   "caps": "IN *1917 | HIS *CAPTAIN | IS *HIT"
+  },
+  {
+   "text": "Albert crawls for ten hours to save him,",
+   "caps": "ALBERT *CRAWLS | FOR *TEN HOURS | TO *SAVE HIM"
+  },
+  {
+   "text": "then falls asleep.",
+   "caps": "THEN *FALLS | *ASLEEP"
+  },
+  {
+   "text": "He's arrested for leaving his post, and led out to be shot.",
+   "caps": "HE'S *ARRESTED | FOR LEAVING | HIS *POST | AND LED *OUT | TO BE *SHOT"
+  },
+  {
+   "text": "At the last moment, a runner arrives.",
+   "caps": "AT THE LAST *MOMENT | A *RUNNER | *ARRIVES"
+  },
+  {
+   "text": "The captain is awake, and clears him.",
+   "caps": "THE CAPTAIN IS *AWAKE | AND *CLEARS HIM"
+  },
+  {
+   "text": "He's credited with eleven hundred and eighty prisoners.",
+   "caps": "HE'S *CREDITED | *1,180 | *PRISONERS"
+  },
+  {
+   "text": "Yet he's still a private.",
+   "caps": "YET HE'S *STILL | A *PRIVATE"
+  },
+  {
+   "text": "Marshal Foch calls him the first soldier of France.",
+   "caps": "MARSHAL *FOCH | CALLS HIM THE | *FIRST SOLDIER | OF *FRANCE"
+  },
+  {
+   "text": "Subscribe for a true war story every day.",
+   "caps": "*SUBSCRIBE | A TRUE WAR *STORY | EVERY *DAY"
+  },
+  {
+   "text": "Which country should I cover next? Comment below.",
+   "caps": "WHICH *COUNTRY | *NEXT? | COMMENT *BELOW"
+  }
+ ],
+ "cta": "SUBSCRIBE FOR MORE",
+ "cta_word": "below"
+}
