@@ -157,18 +157,18 @@ function mural(g, x) {                                                  // the d
   g.font = '800 34px BC'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = 'rgba(240,250,240,.95)'; g.fillText('DAY 1', 0, 62); g.strokeStyle = '#ff6a5a'; g.lineWidth = 7; g.beginPath(); g.moveTo(-58, -26); g.lineTo(58, 40); g.moveTo(58, -26); g.lineTo(-58, 40); g.stroke(); g.restore();
 }
 const K = (a, t) => keys(a, t, ease), KH = (a, t) => [1, 2, 3].map((n) => keys(a.map((q) => [q[0], q[n]]), t, ease));
-const AWAKE = [395, -200, .22];
+const AWAKE = [395, -156, .2];
 export const breathing = (t) => .5 + snore(t) * .9;
 function dragonIn(i, t) {                                               // each lane's dragon at time t
   const o = { x: DX, dir: -1, t, breath: breathing(t), asleep: true };
-  if (i === 0) { o.head = KH([[6.1, 400, -46, 0], [7.0, 440, -205, .3], [7.36, 420, -215, .1], [7.56, 530, -112, .5], [7.72, 530, -112, .5], [8.3, 420, -200, -.1]], t); o.eye = K([[5.65, 0], [5.85, 1]], t); o.jaw = K([[7.1, 0], [7.36, 1], [7.5, 1], [7.58, .25]], t); o.asleep = t < 5.6; o.happy = 1; o.by = K([[6.1, -88], [7, -100]], t); }
-  if (i === 1) { if (t > 10.6) { o.x = 1400; o.dir = 1; o.head = KH([[12.7, 400, -46, 0], [13.6, 420, -196, .2], [17.1, 420, -196, .2], [17.25, 440, -150, .1]], t); o.eye = K([[11.5, 0], [12.5, .55], [13, 1]], t); o.asleep = t < 11.4; o.jaw = K([[16.9, 0], [17.15, 1]], t); } else if (t > 1.9 && t < 4) o.eye = .45 * Math.sin(Math.PI * (t - 1.9) / 2.1); }
+  if (i === 0) { o.head = KH([[6.1, 400, -46, 0], [7.0, 440, -172, .26], [7.36, 420, -190, .08], [7.56, 530, -112, .5], [7.72, 530, -112, .5], [8.3, 420, -190, -.1]], t); o.eye = K([[5.65, 0], [5.85, 1]], t); o.jaw = K([[7.1, 0], [7.36, 1], [7.5, 1], [7.58, .25]], t); o.asleep = t < 5.6; o.happy = 1; o.by = K([[6.1, -88], [7, -100]], t); }
+  if (i === 1) { if (t > 10.6) { o.x = 1400; o.dir = 1; o.head = KH([[12.7, 400, -46, 0], [13.6, 420, -178, .18], [17.1, 420, -178, .18], [17.25, 440, -150, .1]], t); o.eye = K([[11.5, 0], [12.5, .55], [13, 1]], t); o.asleep = t < 11.4; o.jaw = K([[16.9, 0], [17.15, 1]], t); } else if (t > 1.9 && t < 4) o.eye = .45 * Math.sin(Math.PI * (t - 1.9) / 2.1); }
   if (i === 2) { o.eye = K([[3.76, 0], [3.9, .95], [4.6, .95], [4.9, .35], [5.15, 0]], t); o.look = -.4; o.asleep = t < 3.7 || t > 5.2; }
   if (i === 3) { const sadk = clamp((t - 5) / 1) * clamp((11.6 - t) / .6), sh = Math.sin(t * 16) * .12 * (t > 11.0 && t < 11.6 ? 1 : 0);
     o.asleep = t < 1.6; o.eye = K([[1.62, 0], [1.78, 1], [5.2, 1], [6, .62], [9.8, .62], [10.4, 1]], t); o.look = .5; o.sad = sadk; o.happy = clamp((t - 14.5) / .3);
-    o.head = KH([[1.7, 400, -46, 0], [2.2, ...AWAKE], [2.45, 375, -215, -.15], [2.65, 420, -185, .3], [3.6, 420, -185, .3], [4.2, 395, -200, .2], [6, 395, -200, .2], [7.4, 420, -96, .12], [10.2, 420, -96, .12], [11.2, ...AWAKE], [13.2, ...AWAKE], [13.35, 410, -90, .2], [13.9, 410, -120, .2], [14.6, ...AWAKE]], t); o.head[2] += sh;
+    o.head = KH([[1.7, 400, -46, 0], [2.2, ...AWAKE], [2.45, 375, -172, -.15], [2.65, 420, -150, .26], [3.6, 420, -150, .26], [4.2, ...AWAKE], [6, ...AWAKE], [7.4, 420, -96, .12], [10.2, 420, -96, .12], [11.2, ...AWAKE], [13.2, ...AWAKE], [13.35, 410, -90, .2], [13.9, 410, -120, .2], [14.6, ...AWAKE]], t); o.head[2] += sh;
     o.jaw = K([[2.4, 0], [2.55, 1], [3.55, 1], [3.75, 0], [12.4, 0], [12.6, .5], [13.2, .5], [13.4, 0]], t); o.by = K([[1.7, -88], [2.3, -108], [6, -108], [7.4, -90], [10.4, -90], [11.4, -108], [13.2, -108], [13.3, -74], [14, -90], [14.7, -108]], t);
-    o.open = K([[12.0, 0], [12.35, 1], [13.25, 1], [13.6, .3], [14.4, .3], [14.8, 1]], t); const fl = t > 12.35 && t < 13.2 ? t - 12.35 : t > 14.8 ? t - 14.8 : 0; o.flap = .9 - (fl ? .75 - .75 * Math.cos(fl * 11) : 0); o.up = K([[12.5, 0], [12.95, 62], [13.2, 0]], t); if (o.up > 2) o.by = -108; }
+    o.open = K([[12.0, 0], [12.35, 1], [13.25, 1], [13.6, .3], [14.4, .3], [14.8, 1]], t); const fl = t > 12.35 && t < 13.2 ? t - 12.35 : t > 14.8 ? t - 14.8 : 0; o.flap = (t < 14 ? .5 : .9) - (fl ? .75 - .75 * Math.cos(fl * 11) : 0); o.up = K([[12.5, 0], [12.95, 62], [13.2, 0]], t); if (o.up > 2) o.by = -108; }
   return o;
 }
 function sack(g, f, t, x) {
@@ -180,7 +180,7 @@ function sack(g, f, t, x) {
 }
 function theCoin(g, f, t) {                                             // Discipline: one coin slides off the heap
   let x = 1660, y = -150; const hnd = pt(f, f.arms[0][2]);
-  if (t > 11.05 && t < 11.72) { const k = (t - 11.05) / .67; x = lerp(1660, hnd[0] + 12, k); y = lerp(-150, hnd[1] - 8, k * k) - 60 * Math.sin(Math.PI * k); } else if (t >= 11.72 && t < 12.75) { x = hnd[0] + 12; y = hnd[1] - 8; } else if (t >= 12.75) { x = 1624; y = -6; }
+  if (t > 11.05 && t < 11.72) { const k = (t - 11.05) / .67; x = lerp(1660, hnd[0] + 12, k); y = lerp(-150, hnd[1] - 8, k * k) - 12 * Math.sin(Math.PI * k); } else if (t >= 11.72 && t < 12.75) { x = hnd[0] + 12; y = hnd[1] - 8; } else if (t >= 12.75) { x = 1624; y = -6; }
   coin(g, x, y, 15, t > 11.05 && t < 11.72 ? Math.abs(Math.cos(t * 16)) * .8 + .2 : .55); if (t > 11.72 && t < 12.1) star(g, x + 4, y - 14, 34 * (1 - (t - 11.72) / .38));
 }
 export function world(g, cam, t, i, f) {
@@ -189,7 +189,7 @@ export function world(g, cam, t, i, f) {
   if (i === 3) { g.globalAlpha = clamp((15.4 - t) / .3); mural(g, 158); g.globalAlpha = 1; }; exit(g, END, t); floor(g, a, b);
   heap(g, 1230, 300, 120, 2, t); heap(g, 1700, 130, 150, 5, t); heap(g, 2020, 170, 190, 9, t); gem(g, 1960, -128, 17, '#ff6fb0'); gem(g, 2060, -150, 19, '#6fe0ff'); gem(g, 2010, -70, 15, '#9dff8a');
   if (!(i === 3 && t >= FLY)) { const o = dragonIn(i, t); g.save(); g.translate(o.x, -(o.up || 0)); g.scale(o.dir, 1); dragon(g, o); g.restore(); if (o.asleep) { const nx = o.x + o.dir * 530; if (o.dir < 0) { puff(g, t, nx, -60); } zed(g, t, o.x + o.dir * 380, -120); }
-    if (i === 3) { const k = clamp((t - 2.55) / .25) * clamp((3.65 - t) / .2); fire(g, 515, -135, 60, -120, k, t); } }
+    if (i === 3) { const k = clamp((t - 2.55) / .25) * clamp((3.65 - t) / .2); fire(g, 515, -104, 60, -100, k, t); } }
   if (i === 1) sack(g, f, t);
 }
 export function worldFront(g, cam, t, i, f) {
