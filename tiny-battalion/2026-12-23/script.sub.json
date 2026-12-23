@@ -1,0 +1,105 @@
+{
+ "title": "The Wooden Horse",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lead": 0.4,
+ "outro": 1.4,
+ "gap": 0.2,
+ "music": "none",
+ "sources": [
+  "IWM, 'Real life escape attempts by Allied prisoners of war': Philpot, Williams and Codner, 1943, vaulting horse near the perimeter fence; out on 29 October; Philpot by train to Danzig and ship to Sweden, Stockholm 4 November",
+  "Wikipedia, 'Oliver Philpot': out 29 October 1943, 114 days after digging began; travelled as Norwegian margarine salesman Jon Jorgensen; Stockholm 4 November; reunited with the others a week later",
+  "Wikipedia, 'Eric Williams (writer)': perimeter fence some distance from the huts; seismographs; Williams and Codner's idea; sand carried back inside the horse; French labourers via Stettin and Copenhagen to Gothenburg; all three repatriated to Britain",
+  "Wikipedia, 'Michael Codner': tunnel 95 to 100 feet long, exit about 15 ft outside the wire, bowls for shovels, about three months, vaulting masked sound and vibration; MC 1944",
+  "Wikipedia, 'Stalag Luft III': plywood horse carried to the same spot near the fence each day; board over the entrance, covered with dirt; Great Escape 24-25 March 1944: 76 out, 73 recaptured, 50 murdered, 3 got home",
+  "Spyscape, 'Double Drama': two- and three-hour vaulting sessions masked digging from seismograph microphones; 114 days; out just after 6 pm; 76 out in 1944, three reached freedom"
+ ],
+ "lines": [
+  {
+   "text": "Why were prisoners jumping over a wooden box every single day in nineteen forty-three?",
+   "caps": "WHY *JUMP | OVER A *BOX"
+  },
+  {
+   "text": "This is Stalag Luft Three, a Nazi prison camp for airmen.",
+   "caps": "*THIS IS... | A NAZI | PRISON *CAMP | FOR *AIRMEN"
+  },
+  {
+   "text": "The huts are far from the wire,",
+   "caps": "THE *HUTS ARE | FAR FROM THE *WIRE"
+  },
+  {
+   "text": "and microphones listen for digging.",
+   "caps": "AND *MICROPHONES | LISTEN FOR *DIGGING"
+  },
+  {
+   "text": "So two British officers build a gym horse.",
+   "caps": "SO *TWO OFFICERS | BUILD A GYM *HORSE"
+  },
+  {
+   "text": "Every day, prisoners carry it to the same spot,",
+   "caps": "EVERY *DAY | THEY *CARRY IT | TO THE SAME *SPOT"
+  },
+  {
+   "text": "and jump over it, for hours.",
+   "caps": "AND *JUMP OVER IT | FOR *HOURS"
+  },
+  {
+   "text": "But there's a man inside.",
+   "caps": "BUT THERE'S | A *MAN INSIDE"
+  },
+  {
+   "text": "He digs with a bowl,",
+   "caps": "HE *DIGS | WITH A *BOWL"
+  },
+  {
+   "text": "while the jumping hides the noise.",
+   "caps": "WHILE THE *JUMPING | HIDES THE *NOISE"
+  },
+  {
+   "text": "A board goes over the hole, sand on top,",
+   "caps": "A *BOARD | OVER THE *HOLE | *SAND ON TOP"
+  },
+  {
+   "text": "and the horse carries him home.",
+   "caps": "AND THE *HORSE | CARRIES HIM *HOME"
+  },
+  {
+   "text": "A hundred and fourteen days later,",
+   "caps": "*114 DAYS | *LATER"
+  },
+  {
+   "text": "the tunnel is about a hundred feet long.",
+   "caps": "THE *TUNNEL IS | ABOUT *100 FEET"
+  },
+  {
+   "text": "Three men crawl out, past the wire.",
+   "caps": "*THREE MEN | CRAWL *OUT | PAST THE *WIRE"
+  },
+  {
+   "text": "Two pose as Frenchmen, one as a margarine salesman.",
+   "caps": "TWO *FRENCHMEN | ONE AS A | *MARGARINE | *SALESMAN"
+  },
+  {
+   "text": "They hide on ships to Sweden. All three get home.",
+   "caps": "THEY *HIDE | ON SHIPS | TO *SWEDEN | ALL *THREE | GET *HOME"
+  },
+  {
+   "text": "The Great Escape got seventy-six men out of the same camp.",
+   "caps": "THE *GREAT ESCAPE | *76 MEN | OUT OF THE | SAME *CAMP"
+  },
+  {
+   "text": "Only three made it home.",
+   "caps": "ONLY *THREE | MADE IT *HOME"
+  },
+  {
+   "text": "Subscribe for a new true war story every day.",
+   "caps": "*SUBSCRIBE | TRUE WAR *STORY | EVERY *DAY"
+  },
+  {
+   "text": "Would you rather dig, or jump? Comment below.",
+   "caps": "WOULD YOU RATHER | *DIG | OR *JUMP? | COMMENT *BELOW"
+  }
+ ],
+ "cta": "SUBSCRIBE FOR MORE",
+ "cta_word": "below"
+}
