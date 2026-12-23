@@ -1,0 +1,101 @@
+{
+ "title": "The Army Had No Idea This Soldier Was a Woman",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "lead": 0.4,
+ "outro": 1.4,
+ "gap": 0.2,
+ "music": "none",
+ "sources": [
+  "Wikipedia, 'Milunka Savić': born Koprivnica near Novi Pazar, 1892 (infobox also 1890); 1912 took her sick brother's place, cut her hair, wore men's clothes; wounded at Bregalnica, sex discovered in hospital; Karađorđe Star with Swords twice; Crna Bend 1916, credited with capturing 23 Bulgarian soldiers single-handedly; Légion d'Honneur twice, Cross of St George, Order of St Michael and St George; sole female recipient of the Croix de Guerre 1914-1918 with gold palm; cleaning lady at the State Mortgage Bank from 1927; died Belgrade 5 October 1973",
+  "Aleje Sećanja (Belgrade New Cemetery), 'Milunka Savić': enlisted as Milun; hospital staff discovered her after Bregalnica; bomber (grenade thrower) in the Iron Regiment at Kolubara; 23 prisoners at the Crna bend; cleaner at the State Mortgage Bank; remains moved to the Alley of the Greats in 2013 with military honours",
+  "Serbia.com, 'Milunka Savić': name Milun Savić, chest wound in the Second Balkan War, Iron Regiment, other accounts of 43 and 60 prisoners (counts differ), Alley of the Greats 2013",
+  "War History Online, 'Milunka Savić: Possibly the Most Decorated Female in the History of Warfare': grenade wound, nursing offer refused, waited an hour at attention",
+  "In Your Pocket Belgrade, 'Serbia's Real-Life Mulan' (the hour at attention told as legend; 'thought to be' the most decorated female combatant)",
+  "Grey Dynamics, 'Milunka Savić' (Bulgarian grenade, June 1913; thrower of grenades)"
+ ],
+ "lines": [
+  {
+   "text": "Would you risk your life in nineteen twelve, hiding one secret from your own army?",
+   "caps": "RISK YOUR *LIFE | HIDING ONE *SECRET"
+  },
+  {
+   "text": "Milloonka Sahvitch did.",
+   "caps": "MILUNKA *SAVIĆ"
+  },
+  {
+   "text": "Her sick brother is called up to fight,",
+   "caps": "HER SICK *BROTHER | CALLED *UP"
+  },
+  {
+   "text": "so she cuts her hair and takes his place.",
+   "caps": "CUTS HER *HAIR | TAKES *HIS PLACE"
+  },
+  {
+   "text": "On paper, she's a man called Milloon.",
+   "caps": "ON *PAPER | A MAN CALLED *MILUN"
+  },
+  {
+   "text": "Nineteen thirteen. Serbia fights Bulgaria,",
+   "caps": "*1913 | SERBIA *VS BULGARIA"
+  },
+  {
+   "text": "and a grenade hits her.",
+   "caps": "A *GRENADE | HITS *HER"
+  },
+  {
+   "text": "In the hospital, her secret is out.",
+   "caps": "IN THE *HOSPITAL | HER SECRET IS *OUT"
+  },
+  {
+   "text": "Her commander offers her a nursing job.",
+   "caps": "HER *COMMANDER | OFFERS *NURSING"
+  },
+  {
+   "text": "She says no. She wants to fight.",
+   "caps": "SHE SAYS *NO | SHE WANTS TO *FIGHT"
+  },
+  {
+   "text": "The story goes, she stood at attention for an hour,",
+   "caps": "THE *STORY GOES | AT *ATTENTION | FOR AN *HOUR"
+  },
+  {
+   "text": "until he said yes.",
+   "caps": "UNTIL HE SAID *YES"
+  },
+  {
+   "text": "In World War One, she throws grenades for the Iron Regiment.",
+   "caps": "*WORLD WAR 1 | SHE THROWS *GRENADES | THE *IRON REGIMENT"
+  },
+  {
+   "text": "In nineteen sixteen, she's credited with capturing twenty-three men, alone.",
+   "caps": "*1916 | CREDITED WITH *CAPTURING | *23 MEN | *ALONE"
+  },
+  {
+   "text": "Accounts differ. Some say even more.",
+   "caps": "ACCOUNTS *DIFFER | SOME SAY *MORE"
+  },
+  {
+   "text": "She may be the most decorated woman soldier in history.",
+   "caps": "SHE *MAY BE | THE MOST *DECORATED | WOMAN *SOLDIER"
+  },
+  {
+   "text": "After the war? She cleaned offices at a bank.",
+   "caps": "AFTER THE *WAR? | SHE *CLEANED | AT A *BANK"
+  },
+  {
+   "text": "In twenty thirteen, Serbia moved her grave to the Alley of the Greats.",
+   "caps": "*2013 | ALLEY OF THE *GREATS"
+  },
+  {
+   "text": "Subscribe for a new true war story every day.",
+   "caps": "*SUBSCRIBE | A TRUE *WAR STORY | EVERY *DAY"
+  },
+  {
+   "text": "Which country should I cover next? Comment below.",
+   "caps": "WHICH *COUNTRY | *NEXT? | COMMENT *BELOW"
+  }
+ ],
+ "cta": "SUBSCRIBE FOR MORE",
+ "cta_word": "below"
+}
